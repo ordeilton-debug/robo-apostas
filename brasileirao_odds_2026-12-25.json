@@ -1,4 +1,3 @@
 {
-    "erro": "Status code 401",
-    "conteudo": "{\"error\":\"authentication required\",\"code\":\"authentication_required\",\"detail\":\"Send Authorization: Token <YOUR_TOKEN> on every request.\",\"register\":\"https://sports.bzzoiro.com/register/\"}"
+    "erro_excecao": "HTTPSConnectionPool(host='sports.bzzoiro.com', port=443): Read timed out. (read timeout=15)"
 }
